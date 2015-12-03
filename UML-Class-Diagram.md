@@ -1,1 +1,1 @@
-![UML Class Diagram](http://imgur.com/YNr6ljM)
+![UML Class Diagram](http://i.imgur.com/YNr6ljM.jpg?1)
