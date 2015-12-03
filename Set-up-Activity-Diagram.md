@@ -1,0 +1,1 @@
+![Set up Activity Diagram](http://i.imgur.com/2UVaW0E.png)
